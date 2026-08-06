@@ -1,0 +1,25 @@
+{
+  "instructions": [
+    {
+      "id": 1,
+      "action": "chat",
+      "value": "Hello from the internet.",
+      "note": "note is ignored by the mod, it is for you and the AI"
+    },
+    {
+      "id": 2,
+      "action": "command",
+      "value": "time set day"
+    },
+    {
+      "id": 3,
+      "action": "command",
+      "value": "give @a minecraft:cake 1"
+    },
+    {
+      "id": 4,
+      "action": "actionbar",
+      "value": "the bridge is working"
+    }
+  ]
+}
